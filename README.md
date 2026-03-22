@@ -2,6 +2,9 @@
 
 Configuração completa para rodar o ZeroBotLauncher64.exe injetando no PaulistinhaOT (cliente Tibia) no Linux via Wine com Bottles.
 
+<img src="image.png">
+
+
 ---
 
 ## Requisitos
